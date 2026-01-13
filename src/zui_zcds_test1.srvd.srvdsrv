@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service definition ZCDS_TESt1 Managed'
+define service ZUI_ZCDS_TEST1 {
+  expose ZP_CDS_TEST1;
+}
